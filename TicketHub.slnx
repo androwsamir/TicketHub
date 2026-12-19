@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TicketHub.API/TicketHub.API.csproj" />
+  <Project Path="TicketHub.Application/TicketHub.Application.csproj" Id="b6911b34-fabd-4074-b96d-8407fd57583c" />
+  <Project Path="TicketHub.Domain/TicketHub.Domain.csproj" Id="31ed61d5-7355-471b-9f3b-71f8b07087de" />
+  <Project Path="TicketHub.Infrastructure/TicketHub.Infrastructure.csproj" Id="a0e42296-2447-442a-995b-e9db32ba9b8e" />
+</Solution>

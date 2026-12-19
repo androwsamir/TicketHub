@@ -1,0 +1,31 @@
+TicketHub:- 
+# Build output
+bin/
+obj/
+
+# User-specific IDE files
+*.user
+.vs/
+.vscode/
+.idea/
+*.suo
+
+# Local dev database (SQLite)
+*.db
+*.db-shm
+*.db-wal
+
+# Local settings (contain secrets — never commit)
+appsettings.Development.json
+appsettings.Local.json
+
+# .NET secrets
+secrets.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+.nuget/
